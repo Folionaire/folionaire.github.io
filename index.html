@@ -630,6 +630,39 @@
 </div></section>
 
 <style>
+  .reach{display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:18px}
+  .reach a{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:26px;text-decoration:none;display:block;transition:border-color .15s,transform .12s}
+  .reach a:hover{border-color:var(--accent);transform:translateY(-2px)}
+  .reach h3{font-size:18px;margin-bottom:8px}
+  .reach p{color:var(--muted);font-size:14px;margin:0 0 16px}
+  .reach b{font-family:'DM Mono',monospace;font-size:13.5px;color:var(--accent);word-break:break-word}
+</style>
+<section class="sec"><div class="wrap">
+  <div class="sec-head">
+    <div class="kicker">Tell me what is missing</div>
+    <h2>There is one person at the other end.</h2>
+    <p>Most of what is in the app is there because somebody wrote in. If something is broken, wrong, or simply not built yet, say so and it gets looked at properly.</p>
+  </div>
+  <div class="reach">
+    <a href="mailto:folionaire@outlook.com">
+      <h3>Email</h3>
+      <p>Bugs, tax questions, and anything where you need to attach your portfolio file. The most direct route, and the one I check.</p>
+      <b>folionaire@outlook.com</b>
+    </a>
+    <a href="https://x.com/rocket_switch">
+      <h3>X</h3>
+      <p>Quick questions and feature requests in the open, where other people can weigh in. New releases land here first.</p>
+      <b>@rocket_switch</b>
+    </a>
+    <a href="https://folionaire.gumroad.com/l/folionaire">
+      <h3>Gumroad</h3>
+      <p>Anything to do with a purchase: downloading your file again, receipts, or getting the latest version after an update.</p>
+      <b>folionaire.gumroad.com</b>
+    </a>
+  </div>
+</div></section>
+
+<style>
   .final{padding:86px 0;text-align:center;position:relative;overflow:hidden;border-top:1px solid var(--border)}
   .final::before{content:'';position:absolute;inset:-50% 0 auto 0;height:600px;
     background:radial-gradient(ellipse at 50% 30%,color-mix(in srgb,var(--accent) 15%,transparent),transparent 62%);pointer-events:none}
@@ -654,7 +687,7 @@
 <footer><div class="wrap">
   <p><b>Folionaire is a tracking and modelling tool, not financial advice.</b> It does not know your circumstances and nothing in it is a recommendation. Tax calculations follow general Australian rules and are an estimate: have a registered tax agent review a full financial year against your own records before you rely on them.</p>
   <p>Competitor prices are those vendors' own published Australian pricing as at 23 December 2026 and change without notice. Folionaire is not affiliated with Sharesight, Navexa, Stocklight or Simply Wall St. Figures shown in the feature panels above are samples for illustration, not live market data.</p>
-  <p>© 2026 Folionaire · <a href="https://folionaire.gumroad.com/l/folionaire">Gumroad</a> · <a href="https://folionaire.github.io/Folionaire/">Demo</a></p>
+  <p>© 2026 Folionaire · <a href="mailto:folionaire@outlook.com">folionaire@outlook.com</a> · <a href="https://x.com/rocket_switch">@rocket_switch</a> · <a href="https://folionaire.gumroad.com/l/folionaire">Gumroad</a> · <a href="https://folionaire.github.io/Folionaire/">Demo</a></p>
 </div></footer>
 
 <script>
